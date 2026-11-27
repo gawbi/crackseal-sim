@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.log
+
+# 렌더 결과는 다시 만들 수 있고 크다(영상, 텍스처, 프레임). json 결과만 올린다.
+out_exp/
+sim/out_exp/
+sim/out/*.png
+sim/out/*.jpg
+sim/out/*.mp4
+sim/out/*.npz
+sim/out/tex/
+sim/out/frames/

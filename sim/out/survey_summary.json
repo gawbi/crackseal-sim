@@ -1,0 +1,102 @@
+{
+ "summary": {
+  "frames": 43,
+  "step_m": 1.5,
+  "speed_kmh": 30.0,
+  "driven_m": 64.5,
+  "cracks_target": 7,
+  "cracks_found": 6,
+  "crack_length_found_ratio": 0.9526415418334874,
+  "class_match": 5,
+  "potholes": 2,
+  "potholes_found": 2,
+  "false_items": 1,
+  "manhole_arcs_skipped": 2,
+  "empty_patches": [
+   3
+  ],
+  "false_in_empty_or_manhole": 0
+ },
+ "items": [
+  {
+   "kind": "crack",
+   "patch": 0,
+   "cls": "seal",
+   "len_mm": 1395.0000000000002,
+   "w_mm": 10.536870049081365,
+   "found_frac": 1.0,
+   "found": true,
+   "cls_found": "seal"
+  },
+  {
+   "kind": "crack",
+   "patch": 1,
+   "cls": "seal",
+   "len_mm": 1175.999999999999,
+   "w_mm": 6.8734911989213145,
+   "found_frac": 0.9915254237288136,
+   "found": true,
+   "cls_found": "seal"
+  },
+  {
+   "kind": "crack",
+   "patch": 2,
+   "cls": "seal",
+   "len_mm": 1266.000000000001,
+   "w_mm": 4.571452260646962,
+   "found_frac": 0.952755905511811,
+   "found": true,
+   "cls_found": "seal"
+  },
+  {
+   "kind": "crack",
+   "patch": 2,
+   "cls": "seal",
+   "len_mm": 464.99999999999943,
+   "w_mm": 17.286959464262686,
+   "found_frac": 1.0,
+   "found": true,
+   "cls_found": "human"
+  },
+  {
+   "kind": "crack",
+   "patch": 4,
+   "cls": "seal",
+   "len_mm": 663.0000000000002,
+   "w_mm": 8.254312172233423,
+   "found_frac": 1.0,
+   "found": true,
+   "cls_found": "seal"
+  },
+  {
+   "kind": "crack",
+   "patch": 7,
+   "cls": "seal",
+   "len_mm": 902.9999999999975,
+   "w_mm": 6.065786661840103,
+   "found_frac": 1.0,
+   "found": true,
+   "cls_found": "seal"
+  },
+  {
+   "kind": "crack",
+   "patch": 7,
+   "cls": "seal",
+   "len_mm": 270.00000000000097,
+   "w_mm": 3.364702207519383,
+   "found_frac": 0.18181818181818182,
+   "found": false,
+   "cls_found": "seal"
+  },
+  {
+   "kind": "pothole",
+   "patch": 2,
+   "found": true
+  },
+  {
+   "kind": "pothole",
+   "patch": 6,
+   "found": true
+  }
+ ]
+}

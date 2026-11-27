@@ -1,0 +1,90 @@
+{
+ "trials": 30,
+ "overcast_trials": 7,
+ "seal_target_m": 15.808,
+ "coverage": 0.9498987854251012,
+ "handed_to_human_ratio": 0.03694331983805668,
+ "missed_ratio": 0.013157894736842146,
+ "cracks_with_seal_part": 42,
+ "fully_covered_ratio(>=95%)": 0.7857142857142857,
+ "coverage_sunny": 0.8887694303543892,
+ "coverage_overcast": 1.0,
+ "center_err_median_mm": 1.820681546770584,
+ "center_err_p95_mm": 13.24261155746092,
+ "false_seal_total_mm": 0.0,
+ "ik_fail": 0,
+ "ik_points": 3230,
+ "human_target_m": 2.2,
+ "human_sealed_by_robot_ratio": 0.02090909090909091,
+ "skip_target_m": 5.634,
+ "skip_sealed_ratio": 0.34185303514376997,
+ "seal_path_per_stop_m_mean": 0.6116703181303481,
+ "seal_time_per_stop_s_mean": 7.645878976629351,
+ "false_by_kind_mm": {
+  "sealed": 0.0,
+  "manhole": 0.0,
+  "lane": 0.0
+ },
+ "distractor_counts": {
+  "sealed": 16,
+  "manhole": 14,
+  "lane": 11
+ },
+ "manhole_arcs_flagged": 21,
+ "partial(<95%)": [
+  [
+   3002,
+   false,
+   0.0,
+   1.7
+  ],
+  [
+   3006,
+   false,
+   0.84,
+   19.8
+  ],
+  [
+   3006,
+   false,
+   0.949,
+   5.9
+  ],
+  [
+   3009,
+   false,
+   0.586,
+   20.1
+  ],
+  [
+   3011,
+   false,
+   0.711,
+   19.4
+  ],
+  [
+   3019,
+   false,
+   0.803,
+   10.3
+  ],
+  [
+   3025,
+   false,
+   0.551,
+   15.5
+  ],
+  [
+   3027,
+   false,
+   0.0,
+   24.4
+  ],
+  [
+   3027,
+   false,
+   0.935,
+   12.4
+  ]
+ ]
+}

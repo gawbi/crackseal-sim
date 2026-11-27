@@ -1,0 +1,8 @@
+# Isaac Sim 없이 도는 분석·평가 스크립트용 (확인한 버전)
+numpy>=1.26
+scipy>=1.15
+opencv-python>=4.11
+pillow>=11.0
+# crack_sim.py --mode video 에서만 씀
+imageio>=2.34
+# crack_sim.py 는 NVIDIA Isaac Sim 5.1 (pip install isaacsim) 과 RTX GPU 가 필요합니다.

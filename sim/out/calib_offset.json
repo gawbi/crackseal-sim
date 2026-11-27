@@ -1,0 +1,35 @@
+{
+ "band_mm": 20.0,
+ "trials": 40,
+ "worst_direction": true,
+ "rows": [
+  {
+   "offset_mm": 0,
+   "coverage": 0.9675436911849433
+  },
+  {
+   "offset_mm": 5,
+   "coverage": 0.9653671339863005
+  },
+  {
+   "offset_mm": 8,
+   "coverage": 0.963254593175853
+  },
+  {
+   "offset_mm": 10,
+   "coverage": 0.949875168043019
+  },
+  {
+   "offset_mm": 12,
+   "coverage": 0.8499455860700339
+  },
+  {
+   "offset_mm": 15,
+   "coverage": 0.32392292426861274
+  },
+  {
+   "offset_mm": 20,
+   "coverage": 0.0
+  }
+ ]
+}

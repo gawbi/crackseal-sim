@@ -1,0 +1,33 @@
+{
+ "stops_per_crack": 2,
+ "crack_m": 3.5,
+ "assumptions": {
+  "spacing_m": 12.5,
+  "drive_mps": 1.3888888888888888,
+  "settle_s": 5.0,
+  "detect_s": 3.0,
+  "approach_s": 4.0,
+  "shift_s": 8.0,
+  "clean_mps": 0.15
+ },
+ "rows": [
+  {
+   "seal_mps": 0.05,
+   "sec_per_crack": 129.33333333333334,
+   "crack_m_per_hour": 97.42268041237112,
+   "lane_m_per_hour": 347.9381443298969
+  },
+  {
+   "seal_mps": 0.1,
+   "sec_per_crack": 94.33333333333334,
+   "crack_m_per_hour": 133.56890459363956,
+   "lane_m_per_hour": 477.0318021201413
+  },
+  {
+   "seal_mps": 0.15,
+   "sec_per_crack": 82.66666666666667,
+   "crack_m_per_hour": 152.41935483870967,
+   "lane_m_per_hour": 544.3548387096774
+  }
+ ]
+}
