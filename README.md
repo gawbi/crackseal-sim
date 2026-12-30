@@ -9,6 +9,8 @@
 | ![작업 트럭과 로봇 팔](docs/robot_hero.jpg) | ![균열 인식 결과](docs/trial_overlay.jpg) |
 | ![옆에서 본 실링](docs/robot_side.jpg) | ![주행하며 노면을 찍는 탐지 차량](docs/survey_car.jpg) |
 
+요약 영상(52초): https://youtu.be/AqsKZ_4jKtI
+
 ## 무엇을 따져 봤나
 
 지자체 도로 예방정비 아이디어(시 차량 카메라로 균열을 찾고, 봄과 가을에 묶어 메우고, 겨울 뒤 다시 확인)를 실제 도로에 내놓기 전에, 두 가지를 가상 도로에서 먼저 시험했습니다.
